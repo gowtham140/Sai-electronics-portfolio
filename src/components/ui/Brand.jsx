@@ -20,7 +20,7 @@ export default function Brand({ className, compact = false }) {
         className="hidden h-9 w-auto shrink-0 dark:block"
       />
       {!compact && (
-        <span className="hidden whitespace-nowrap text-[9px] font-semibold uppercase tracking-[0.18em] text-muted sm:block lg:hidden xl:block">
+        <span className="hidden whitespace-nowrap text-[9px] font-semibold uppercase tracking-[0.18em] text-muted sm:block lg:hidden">
           {content.ui.brandTagline}
         </span>
       )}

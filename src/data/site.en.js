@@ -40,6 +40,7 @@ export const en = {
   fullAddress,
   nav: [
     { label: 'Services', href: '#services' },
+    { label: 'Products', href: '#products' },
     { label: 'Why us', href: '#why-us' },
     { label: 'Our work', href: '#work' },
     { label: 'Recent work', href: '#recent-work' },
@@ -117,6 +118,86 @@ export const en = {
       description:
         'New appliances, certified refurbished units, remotes, mounts, cables and hard-to-find spares.',
       note: 'In-store',
+    },
+  ],
+  products: [
+    {
+      image: '/media/products/home-theatre-combo.webp',
+      name: '5.1 Home Theatre Combo',
+      category: 'Home theatre',
+      price: 8499,
+      oldPrice: 10999,
+      note: '5.1 channel · amplifier + speakers',
+      available: true,
+    },
+    {
+      image: '/media/products/bluetooth-speaker.webp',
+      name: 'Bluetooth Party Speaker',
+      category: 'Audio',
+      price: 1499,
+      oldPrice: 1999,
+      note: 'Portable · rechargeable battery',
+      available: true,
+    },
+    {
+      image: '/media/products/custom-name-board.avif',
+      name: 'Custom Name Board',
+      category: 'Custom',
+      price: 2500,
+      note: 'Made to order · LED options',
+      available: true,
+    },
+    {
+      image: '/media/products/display-change.jpg',
+      name: 'LED TV Display Change',
+      category: 'TV service',
+      price: 3999,
+      oldPrice: 4999,
+      note: 'Panel + backlight · installation',
+      available: true,
+    },
+    {
+      image: '/media/products/electrical-board.webp',
+      name: 'Modular Switch Board',
+      category: 'Electrical',
+      price: 650,
+      oldPrice: 850,
+      note: '6A modular board with sockets',
+      available: true,
+    },
+    {
+      image: '/media/products/speakers.webp',
+      name: 'Bookshelf Speakers (Pair)',
+      category: 'Audio',
+      price: 1999,
+      note: '2-way · 6 inch drivers',
+      available: true,
+    },
+    {
+      image: '/media/products/subwoofer.jpeg',
+      name: '12-inch Subwoofer',
+      category: 'Audio',
+      price: 4499,
+      oldPrice: 5499,
+      note: 'Deep bass · bass reflex cabinet',
+      available: true,
+    },
+    {
+      image: '/media/products/tv-remote.webp',
+      name: 'Universal TV Remote',
+      category: 'Accessories',
+      price: 399,
+      oldPrice: 599,
+      note: 'Works with Samsung, LG & more',
+      available: true,
+    },
+    {
+      image: '/media/products/tv-screen-repair.webp',
+      name: 'TV Screen Repair',
+      category: 'TV service',
+      price: 2499,
+      note: 'Cracked panel & backlight fix',
+      available: true,
     },
   ],
   brands: [
@@ -460,6 +541,12 @@ export const en = {
         description:
           'From LED TV display changes and CCTV fitting to lorry, bus and home theatre audio setups, we handle the whole job — and explain it in plain language.',
       },
+      products: {
+        eyebrow: 'In stock now',
+        title: 'Products & spares.',
+        description:
+          'Speakers, remotes, boards, home theatre combos and more — in stock and ready to take home. Call or WhatsApp to confirm availability.',
+      },
       why: {
         eyebrow: 'Why Sri Sai Electronics',
         title: 'The difference is in the details.',
@@ -504,6 +591,14 @@ export const en = {
     servicesCta: {
       title: 'Not sure what’s wrong?',
       text: 'Send a photo or a short video on WhatsApp. We’ll tell you if it’s worth repairing.',
+    },
+    products: {
+      available: 'Available',
+      inStock: 'Stock available',
+      outOfStock: 'Out of stock',
+      enquire: 'Enquire',
+      stockNote: 'Stock changes daily. Call or WhatsApp to confirm availability before visiting.',
+      whatsappMessage: 'Hi Sri Sai Electronics, I would like to know more about {product}.',
     },
     why: {
       byNumbers: 'By the numbers',

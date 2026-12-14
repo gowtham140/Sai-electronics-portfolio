@@ -12,6 +12,7 @@ import Container from './Container'
 
 const sectionIds = [
   'services',
+  'products',
   'why-us',
   'work',
   'recent-work',
@@ -82,7 +83,7 @@ export default function Navbar() {
   }, [open])
 
   useEffect(() => {
-    const query = window.matchMedia('(min-width: 1024px)')
+    const query = window.matchMedia('(min-width: 1280px)')
     const onChange = () => {
       if (query.matches) setOpen(false)
     }
@@ -103,7 +104,7 @@ export default function Navbar() {
         <Container className="flex h-16 items-center justify-between gap-4">
           <Brand />
 
-          <nav aria-label={ui.nav.primary} className="hidden items-center gap-1 lg:flex">
+          <nav aria-label={ui.nav.primary} className="hidden items-center gap-0.5 xl:flex">
             {nav.map((item) => {
               const isActive = active === item.href.slice(1)
               return (
@@ -112,7 +113,7 @@ export default function Navbar() {
                   href={item.href}
                   aria-current={isActive ? 'true' : undefined}
                   className={cx(
-                    'rounded-full px-2.5 py-2 text-sm transition-colors duration-150',
+                    'rounded-full px-2 py-2 text-[13px] transition-colors duration-150',
                     isActive
                       ? 'bg-elevated font-medium text-ink'
                       : 'text-muted hover:text-ink',
@@ -129,7 +130,7 @@ export default function Navbar() {
               <ThemeToggle />
             </div>
             <LanguageToggle />
-            <div className="hidden xl:block">
+            <div className="hidden 2xl:block">
               <Button
                 href={shop.whatsappUrl}
                 size="icon"
@@ -146,7 +147,7 @@ export default function Navbar() {
               aria-expanded={open}
               aria-controls="mobile-menu"
               aria-label={open ? ui.nav.closeMenu : ui.nav.openMenu}
-              className="press grid size-11 place-items-center rounded-full border border-line bg-surface text-ink lg:hidden"
+              className="press grid size-11 place-items-center rounded-full border border-line bg-surface text-ink xl:hidden"
             >
               {open ? (
                 <X size={18} aria-hidden="true" />
@@ -166,7 +167,7 @@ export default function Navbar() {
             aria-label={ui.nav.closeMenu}
             tabIndex={-1}
             onClick={() => setOpen(false)}
-            className="fixed inset-0 z-40 cursor-default bg-black/45 backdrop-blur-[2px] lg:hidden"
+            className="fixed inset-0 z-40 cursor-default bg-black/45 backdrop-blur-[2px] xl:hidden"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
@@ -178,7 +179,7 @@ export default function Navbar() {
             key="menu-panel"
             id="mobile-menu"
             ref={panelRef}
-            className="fixed inset-x-3 top-[4.25rem] z-50 max-h-[calc(100svh-5.25rem)] overflow-y-auto rounded-2xl border border-line bg-surface p-4 shadow-2xl lg:hidden"
+            className="fixed inset-x-3 top-[4.25rem] z-50 max-h-[calc(100svh-5.25rem)] overflow-y-auto rounded-2xl border border-line bg-surface p-4 shadow-2xl xl:hidden"
             initial={{ opacity: 0, y: -8, scale: 0.98 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: -8, scale: 0.98 }}

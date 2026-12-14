@@ -9,6 +9,7 @@ import Faq from './components/sections/Faq'
 import Gallery from './components/sections/Gallery'
 import Hero from './components/sections/Hero'
 import Location from './components/sections/Location'
+import Products from './components/sections/Products'
 import RecentWork from './components/sections/RecentWork'
 import Services from './components/sections/Services'
 import Testimonials from './components/sections/Testimonials'
@@ -41,6 +42,7 @@ function App() {
           <Hero />
           <Brands />
           <Services />
+          <Products />
           <WhyUs />
           <Gallery />
           <RecentWork />

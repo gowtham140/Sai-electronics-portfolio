@@ -40,6 +40,7 @@ export const ta = {
   fullAddress,
   nav: [
     { label: 'சேவைகள்', href: '#services' },
+    { label: 'தயாரிப்புகள்', href: '#products' },
     { label: 'ஏன் நாங்கள்', href: '#why-us' },
     { label: 'எங்கள் பணி', href: '#work' },
     { label: 'சமீபத்திய பணி', href: '#recent-work' },
@@ -117,6 +118,86 @@ export const ta = {
       description:
         'புதிய சாதனங்கள், சான்றளிக்கப்பட்ட புதுப்பிக்கப்பட்ட யூனிட்கள், ரிமோட்கள், மவுண்ட்கள், கேபிள்கள் மற்றும் அரிதான உதிரிபாகங்கள்.',
       note: 'கடையில்',
+    },
+  ],
+  products: [
+    {
+      image: '/media/products/home-theatre-combo.webp',
+      name: '5.1 ஹோம் தியேட்டர் காம்போ',
+      category: 'ஹோம் தியேட்டர்',
+      price: 8499,
+      oldPrice: 10999,
+      note: '5.1 சேனல் · ஆம்ப்ளிஃபையர் + ஸ்பீக்கர்கள்',
+      available: true,
+    },
+    {
+      image: '/media/products/bluetooth-speaker.webp',
+      name: 'ப்ளூடூத் பார்ட்டி ஸ்பீக்கர்',
+      category: 'ஆடியோ',
+      price: 1499,
+      oldPrice: 1999,
+      note: 'எடுத்துச் செல்லக்கூடியது · ரீசார்ஜபிள்',
+      available: true,
+    },
+    {
+      image: '/media/products/custom-name-board.avif',
+      name: 'தனிப்பயன் பெயர்ப் பலகை',
+      category: 'தனிப்பயன்',
+      price: 2500,
+      note: 'ஆர்டரின் பேரில் · LED விருப்பங்கள்',
+      available: true,
+    },
+    {
+      image: '/media/products/display-change.jpg',
+      name: 'LED டிவி டிஸ்ப்ளே மாற்றம்',
+      category: 'டிவி சேவை',
+      price: 3999,
+      oldPrice: 4999,
+      note: 'பேனல் + பேக்லைட் · நிறுவலுடன்',
+      available: true,
+    },
+    {
+      image: '/media/products/electrical-board.webp',
+      name: 'மாடுலர் சுவிட்ச் போர்டு',
+      category: 'மின்சாரம்',
+      price: 650,
+      oldPrice: 850,
+      note: '6A மாடுலர் போர்டு, சாக்கெட்டுகளுடன்',
+      available: true,
+    },
+    {
+      image: '/media/products/speakers.webp',
+      name: 'புக்ஷெல்ஃப் ஸ்பீக்கர்கள் (ஜோடி)',
+      category: 'ஆடியோ',
+      price: 1999,
+      note: '2-வழி · 6 இஞ்ச் டிரைவர்கள்',
+      available: true,
+    },
+    {
+      image: '/media/products/subwoofer.jpeg',
+      name: '12-இஞ்ச் சப்வூஃபர்',
+      category: 'ஆடியோ',
+      price: 4499,
+      oldPrice: 5499,
+      note: 'ஆழமான பேஸ் · பேஸ் ரிஃப்ளெக்ஸ்',
+      available: true,
+    },
+    {
+      image: '/media/products/tv-remote.webp',
+      name: 'யுனிவர்சல் டிவி ரிமோட்',
+      category: 'துணைக்கருவிகள்',
+      price: 399,
+      oldPrice: 599,
+      note: 'Samsung, LG மற்றும் பலவற்றுக்கு',
+      available: true,
+    },
+    {
+      image: '/media/products/tv-screen-repair.webp',
+      name: 'டிவி ஸ்கிரீன் பழுது',
+      category: 'டிவி சேவை',
+      price: 2499,
+      note: 'விரிசல் பேனல் & பேக்லைட் சரிசெய்தல்',
+      available: true,
     },
   ],
   brands: [
@@ -460,6 +541,12 @@ export const ta = {
         description:
           'LED டிவி டிஸ்ப்ளே மாற்றம் மற்றும் சிசிடிவி பொருத்துதல் முதல் லாரி, பஸ் மற்றும் ஹோம் தியேட்டர் ஒலி அமைப்புகள் வரை — முழு வேலையையும் எளிய மொழியில் விளக்கி செய்கிறோம்.',
       },
+      products: {
+        eyebrow: 'இப்போது இருப்பில்',
+        title: 'தயாரிப்புகள் & உதிரிபாகங்கள்.',
+        description:
+          'ஸ்பீக்கர்கள், ரிமோட்கள், போர்டுகள், ஹோம் தியேட்டர் காம்போக்கள் மற்றும் பல — இருப்பில், வீட்டுக்கு எடுத்துச் செல்லத் தயார். இருப்பை உறுதிசெய்ய அழைக்கவும் அல்லது வாட்ஸ்அப் செய்யவும்.',
+      },
       why: {
         eyebrow: 'ஏன் ஸ்ரீ சாய் எலக்ட்ரானிக்ஸ்',
         title: 'வித்தியாசம் விவரங்களில் தெரியும்.',
@@ -504,6 +591,14 @@ export const ta = {
     servicesCta: {
       title: 'என்ன பிரச்சினை என்று தெரியவில்லையா?',
       text: 'வாட்ஸ்அப்பில் புகைப்படம் அல்லது குறுகிய வீடியோ அனுப்புங்கள். பழுதுபார்க்கலாமா என்று சொல்கிறோம்.',
+    },
+    products: {
+      available: 'கிடைக்கும்',
+      inStock: 'இருப்பு உள்ளது',
+      outOfStock: 'இருப்பு இல்லை',
+      enquire: 'விசாரிக்க',
+      stockNote: 'இருப்பு தினமும் மாறும். கடைக்கு வரும் முன் அழைத்து அல்லது வாட்ஸ்அப் செய்து உறுதிசெய்யவும்.',
+      whatsappMessage: 'வணக்கம் ஸ்ரீ சாய் எலக்ட்ரானிக்ஸ், {product} பற்றி மேலும் தெரிந்துகொள்ள விரும்புகிறேன்.',
     },
     why: {
       byNumbers: 'எண்களில்',
