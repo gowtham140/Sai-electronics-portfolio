@@ -644,9 +644,9 @@ export const en = {
     },
     footer: {
       blurb:
-        'Honest electronics sales, repair and installation for homes and shops across Tirukkoyilur and nearby areas.',
+        'Honest electronics sales, repair and installation for homes and shops across Tirukkoyilur and the surrounding areas.',
       explore: 'Explore',
-      visit: 'Visit the shop',
+      visit: 'Visit us',
       call: 'Call',
       email: 'Email',
       hours: [
@@ -655,6 +655,7 @@ export const en = {
       ],
       rights: '© {year} {name}. All rights reserved.',
       gst: 'GST invoice available on request · Tirukkoyilur, Tamil Nadu',
+      visitors: 'Visitors',
     },
     mobileCta: {
       label: 'Quick contact',

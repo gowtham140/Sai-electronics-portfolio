@@ -1,5 +1,6 @@
 import { Clock, Mail, MapPin, MessageCircle, Phone } from 'lucide-react'
 import { useContent } from '../../i18n/language'
+import { useEffect, useState } from 'react'
 import { format } from '../../lib/format'
 import Brand from '../ui/Brand'
 import Container from './Container'
@@ -10,6 +11,24 @@ export default function Footer() {
   const content = useContent()
   const { fullAddress, nav, shop, ui } = content
   const footer = ui.footer
+  const [visitorCount, setVisitorCount] = useState(null)
+
+  useEffect(() => {
+    const key = 'visitor_count_shown'
+    if (sessionStorage.getItem(key)) return
+    sessionStorage.setItem(key, '1')
+    ;(async () => {
+      try {
+        const res = await fetch(
+          'https://abacus.jasoncameron.dev/hit/sai-electronics-tirukkoyilur/visits'
+        )
+        const data = await res.json()
+        setVisitorCount(data.value ?? data)
+      } catch {
+        setVisitorCount(0)
+      }
+    })()
+  }, [])
 
   return (
     <footer className="border-t border-line bg-surface/50">
@@ -101,6 +120,7 @@ export default function Footer() {
         <div className="mt-12 flex flex-col gap-2 border-t border-line pt-6 text-xs text-muted sm:flex-row sm:items-center sm:justify-between">
           <p>{format(footer.rights, { year, name: shop.name })}</p>
           <p>{footer.gst}</p>
+          {visitorCount !== null && <p className="text-muted">{footer.visitors} {visitorCount}</p>}
         </div>
       </Container>
     </footer>
